@@ -3,4 +3,4 @@
 -----
 * sin link
 ----
-* [Visual](visual)
+* [Visual](visual-para-ver)
